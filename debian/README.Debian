@@ -1,0 +1,29 @@
+queso for DEBIAN
+----------------------
+
+Important note: queso is de-facto orphaned upstream. The
+Debian maintainer is willing to continue supporting this package but
+I do not hope to fix everything.
+
+On Debian, queso is not installed setuid root because no 
+security analysis has been performed. You therefore
+have to be root to run it. (Original queso is installed
+setuid root, I'm waiting for more infos to do the same
+on Debian.)
+
+The Debian version has been patched (see patch-alpha-64bits.diff)
+by Bart Warmerdam <bartw@xs4all.nl> for 64-bits support. Many
+thanks to him. The patch (against 980922) has been sent to the 
+upstream author.
+
+Another patch, by Dan Gohman <gohmandj@cda.mrs.umn.edu>, fixes
+a bug with route handling. 
+
+Full documentation is in a file in /usr/doc/queso (in 
+Spanish and English).
+
+Stephane Bortzmeyer <bortzmeyer@debian.org>, Thu, 16 Jul 1998 16:19:21 +0200
+
+
+
+

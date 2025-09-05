@@ -1,0 +1,15 @@
+Source: queso
+Section: net
+Priority: optional
+Maintainer: Ola Lundqvist <opal@debian.org>
+Standards-Version: 3.5.2
+Build-Depends: debhelper (>> 3.0.0)
+
+Package: queso
+Architecture: any
+Depends: ${shlibs:Depends}
+Description: Guess the operating system of a remote machine
+ This program probes a remote machine with a certain sequence of TCP packets.
+ By analysing the response packets it can determine the type of operating
+ system that runs on the remote machine, the version of that OS and sometimes
+ it can even give information about the configuration of that machine.

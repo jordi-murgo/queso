@@ -1,0 +1,107 @@
+queso (0.980922b-3) unstable; urgency=low
+
+  * New maintainer, closes: #141848, #105163, #92722, #97775.
+  * Converted from debmake to debhelper which fixed some lintian
+    warnings.
+
+ -- Ola Lundqvist <opal@debian.org>  Tue,  9 Apr 2002 22:21:46 +0200
+
+queso (0.980922b-2.1.1) unstable; urgency=low
+
+  * NMU.
+  * Remove tiny and pointless debhelper usage from debian/rules and add
+    Build-Depends: debmake. (Closes: #105163)
+
+ -- Eric Gillespie, Jr. <epg@debian.org>  Tue, 17 Jul 2001 11:08:25 -0600
+
+queso (0.980922b-2.1) unstable; urgency=low
+
+  * Non-maintainer upload. 
+  * Add real manpages. Closes: #92722
+  * Fix description in control file. Closes: #97775
+
+ -- Guus Sliepen <guus@sliepen.warande.net>  Tue, 29 May 2001 17:45:20 +0200
+
+queso (0.980922b-2) unstable; urgency=low
+
+  * New configuration file, closes #45010, #49241
+  * network/prefix-length option documented.
+  * Switch to FHS
+  
+ -- Stephane Bortzmeyer <bortzmeyer@debian.org>  Mon, 13 Mar 2000 16:05:19 +0100
+
+queso (0.980922b-1) unstable; urgency=low
+
+  * False upstream release in order to calm down dinstall, which refuses the
+    new '.orig'
+
+ -- Stephane Bortzmeyer <bortzmeyer@debian.org>  Thu, 18 Feb 1999 09:22:43 +0100
+
+queso (0.980922-8) unstable; urgency=low
+
+  * Fix routing bug by Dan Gohman <gohmandj@cda.mrs.umn.edu>. Closes #33135
+  * Fix a bug in the packaging (wrong directory name in the .orig file)
+  * Light improvment of the manual page
+
+ -- Stephane Bortzmeyer <bortzmeyer@debian.org>  Mon, 15 Feb 1999 11:17:47 +0100
+
+queso (0.980922-7) frozen unstable; urgency=low
+
+  * A new cleaning of the build process. Closes #30823.
+
+ -- Stephane Bortzmeyer <bortzmeyer@debian.org>  Sat, 19 Dec 1998 16:27:04 +0100
+
+queso (0.980922-6) frozen unstable; urgency=low
+
+  * Fix the 64-bits mistakes (patch made by Bart Warmerdam <bartw@xs4all.nl>). Closes #30677
+  * A few cleanings in the build process (removes the results of configure)
+
+ -- Stephane Bortzmeyer <bortzmeyer@debian.org>  Mon, 14 Dec 1998 13:38:30 +0100
+
+queso (0.980922-5) frozen unstable; urgency=low
+
+  * Fix the wrong dependency on libc6 >= 2.0.7u
+
+ -- Stephane Bortzmeyer <bortzmeyer@debian.org>  Wed,  9 Dec 1998 11:25:40 +0100
+
+queso (0.980922-4) frozen unstable; urgency=low
+
+  * Recompiled with a new libc, fixes a nasty libc6 bug.
+
+ -- Stephane Bortzmeyer <bortzmeyer@debian.org>  Thu, 26 Nov 1998 13:31:40 +0100
+
+queso (0.980922-3) frozen unstable; urgency=low
+ 
+  * No changes, just to be sure the upload is to frozen 
+
+ -- Stephane Bortzmeyer <bortzmeyer@debian.org>  Thu, 19 Nov 1998 08:46:48 +0100
+
+queso (0.980922-2) frozen unstable; urgency=low
+
+  * The man page is there. Closes #28330
+
+ -- Stephane Bortzmeyer <bortzmeyer@debian.org>  Thu, 12 Nov 1998 21:49:17 +0100
+
+queso (0.980922-1) unstable; urgency=low
+
+  * New upstream release. Cleaning up. First public release.
+
+ -- Stephane Bortzmeyer <bortzmeyer@debian.org>  Tue, 29 Sep 1998 15:14:09 +0200
+
+queso (0.980822-1) unstable; urgency=low
+
+  * Numbering change in the version
+
+ -- Stephane Bortzmeyer <bortzmeyer@pasteur.fr>  Wed, 26 Aug 1998 14:52:30 +0200
+
+queso (980822-1) unstable; urgency=low
+
+  * New upstream release
+
+ -- Stephane Bortzmeyer <bortzmeyer@pasteur.fr>  Wed, 26 Aug 1998 14:35:03 +0200
+
+queso (980726-1) unstable; urgency=low
+
+  * Initial Release.
+
+ -- Stephane Bortzmeyer <bortzmeyer@pasteur.fr>  Wed, 22 Jul 1998 10:18:09 +0200

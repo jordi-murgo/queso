@@ -1,0 +1,87 @@
+.Dd 2001-04-03
+.Dt QUESO 8
+.Os "Debian GNU/Linux"
+.\" Manual page created by Guus Sliepen <guus@sliepen.warande.net>
+.Sh NAME
+.Nm queso
+.Nd Guess the operating system of a remote machine.
+.Sh SYNOPSIS
+.Nm
+.Op Fl vdw
+.Op Fl p Ar port
+.Op Fl f Ar srcIP
+.Op Fl c Ar file
+.Op Fl t Ar seconds
+.Op Fl n Ar times
+.Op Fl z Ar usec
+.Ar host.com[/bits][:port] No ...
+.Sh DESCRIPTION
+.Nm
+is a tool to discover which type of operating system is running on a remote
+host. It is based on the fact that different operating systems have slight
+differences in their TCP implementation. Sending a certain packet to such a
+host results in different responses, depending on the operating system.
+.Pp
+To probe a host, run
+.Nm
+with the hostname or IP address of the target on the command line. By default,
+.Nm
+will probe port 80. To select another port, append a colon and the desired
+portnumber to the hostname. To probe multiple hosts in one go, specify each of
+them on the command line or specify the number of bits of the subnet that has
+to be probed.
+.Sh OPTIONS
+.Bl -tag -width indent
+.It Fl v
+Shows version number and exits.
+.It Fl d
+Debug mode. Prints information about received packets.
+.It Fl w
+If an unknown operating system is detected, write the information of the
+received packets to
+.Pa /etc/queso.conf .
+.Nm
+will recognize this operating system from now on. To give it a sensible name,
+you have to edit
+.Pa /etc/queso.conf .
+.It Fl p Ar port
+Select the default remote port. If not specified, the default is port 80.
+.It Fl f Ar srcIP
+Override source IP on outgoing packets. Useful if you have multiple IP
+addresses on one interface.
+.It Fl c Ar file
+Select an alternate config file. If not specified, information is read from
+.Pa /etc/queso.conf .
+.It Fl t Ar seconds
+Set reception timeout. If not specified, the default is 3 seconds.
+.It Fl n Ar times
+Choose how many times packets are sent. Normally
+.Nm
+only tries to probe a host once.
+.It Fl z Ar usec
+Select the interval between outgoing packets. The default is 100 microseconds.
+Enlarge this value to prevent flood. Especially useful when probing entire
+subnets.
+.El
+.Sh FILES
+.Bl -tag -width indent
+.It Pa /etc/queso.conf
+Not strictly a configuration file, but a database used to match responses to
+operating systems.
+.El
+.Sh NOTES
+Since
+.Nm
+uses a RAW socket to generate custom IP datagrams, you need to be root to be
+able to run this program.
+.Sh SEE ALSO
+.Xr queso.conf 5
+.Sh AUTHOR
+.Nm
+has been written by
+.An Jordi Murgó Aq savage@apostols.org .
+.Pp
+This manual page was written by
+.An Guus Sliepen Aq guus@sliepen.warande.net
+for the Debian GNU/Linux system.
+
